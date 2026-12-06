@@ -1,0 +1,484 @@
+{
+ "brand": {
+  "name": "Khay Stitches",
+  "whatsapp": "2348087442174",
+  "phoneDisplay": "0808 744 2174",
+  "currency": "₦"
+ },
+ "fabrics": [
+  {
+   "id": "ankara",
+   "name": "Ankara",
+   "note": "Printed wax cotton",
+   "pricePerYard": 3000,
+   "options": [
+    {
+     "id": "red-reed",
+     "name": "Red Reed",
+     "texture": "fabrics/ankara/red-reed.jpg",
+     "repeatCm": 22
+    },
+    {
+     "id": "golden-scales",
+     "name": "Golden Scales",
+     "texture": "fabrics/ankara/golden-scales.jpg",
+     "repeatCm": 18
+    },
+    {
+     "id": "crimson-crosses",
+     "name": "Crimson Crosses",
+     "texture": "fabrics/ankara/crimson-crosses.jpg",
+     "repeatCm": 24
+    }
+   ]
+  },
+  {
+   "id": "senator",
+   "name": "Senator Material",
+   "note": "Smooth plain twill, holds a crisp shape",
+   "pricePerYard": 3800,
+   "options": [
+    {
+     "id": "maroon",
+     "name": "Maroon",
+     "hex": "#7a1530",
+     "texture": "fabrics/senator/maroon.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "orchid",
+     "name": "Orchid Pink",
+     "hex": "#b9569f",
+     "texture": "fabrics/senator/orchid.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "ash",
+     "name": "Ash Grey",
+     "hex": "#8d8b88",
+     "texture": "fabrics/senator/ash.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "white",
+     "name": "Pure White",
+     "hex": "#efede8",
+     "texture": "fabrics/senator/white.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "black",
+     "name": "Jet Black",
+     "hex": "#18181b",
+     "texture": "fabrics/senator/black.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "navy",
+     "name": "Navy Blue",
+     "hex": "#1b2a4e",
+     "texture": "fabrics/senator/navy.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "chocolate",
+     "name": "Chocolate",
+     "hex": "#4a2c20",
+     "texture": "fabrics/senator/chocolate.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "olive",
+     "name": "Olive Green",
+     "hex": "#5a6338",
+     "texture": "fabrics/senator/olive.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "sky",
+     "name": "Sky Blue",
+     "hex": "#8fb4dc",
+     "texture": "fabrics/senator/sky.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "cream",
+     "name": "Cream",
+     "hex": "#e3d6b8",
+     "texture": "fabrics/senator/cream.jpg",
+     "repeatCm": 10
+    }
+   ]
+  },
+  {
+   "id": "wool",
+   "name": "Cashmere Wool",
+   "note": "7 Star super 220s, soft and premium",
+   "pricePerYard": 5000,
+   "options": [
+    {
+     "id": "ash",
+     "name": "Ash Grey",
+     "hex": "#8f9094",
+     "texture": "fabrics/wool/ash.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "charcoal",
+     "name": "Charcoal",
+     "hex": "#3b3e43",
+     "texture": "fabrics/wool/charcoal.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "navy",
+     "name": "Navy",
+     "hex": "#1d2b4d",
+     "texture": "fabrics/wool/navy.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "black",
+     "name": "Black",
+     "hex": "#141417",
+     "texture": "fabrics/wool/black.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "chocolate",
+     "name": "Chocolate Brown",
+     "hex": "#3d2a22",
+     "texture": "fabrics/wool/chocolate.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "wine",
+     "name": "Wine",
+     "hex": "#5e1a2c",
+     "texture": "fabrics/wool/wine.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "camel",
+     "name": "Camel",
+     "hex": "#a98a62",
+     "texture": "fabrics/wool/camel.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "forest",
+     "name": "Forest Green",
+     "hex": "#1f4a3a",
+     "texture": "fabrics/wool/forest.jpg",
+     "repeatCm": 10
+    },
+    {
+     "id": "stone",
+     "name": "Stone",
+     "hex": "#b9b4a8",
+     "texture": "fabrics/wool/stone.jpg",
+     "repeatCm": 10
+    }
+   ]
+  }
+ ],
+ "styles": [
+  {
+   "id": "senator",
+   "name": "Senator",
+   "blurb": "Round neck, front placket, chest pocket. The classic native two-piece.",
+   "yards": 4,
+   "sewingFee": 25000,
+   "also": "Senator with Ankara accents",
+   "parts": [
+    {
+     "id": "top",
+     "label": "Top",
+     "allow": [
+      "senator",
+      "wool",
+      "ankara"
+     ],
+     "default": [
+      "senator",
+      "chocolate"
+     ]
+    },
+    {
+     "id": "trousers",
+     "label": "Trousers",
+     "allow": [
+      "senator",
+      "wool"
+     ],
+     "default": [
+      "senator",
+      "chocolate"
+     ]
+    },
+    {
+     "id": "accent",
+     "label": "Accent trim (pocket, placket, sleeve)",
+     "allow": [
+      "ankara",
+      "senator",
+      "wool"
+     ],
+     "default": [
+      "ankara",
+      "golden-scales"
+     ]
+    }
+   ],
+   "photos": {
+    "front": "reference/senator_front.jpg",
+    "back": "reference/senator_back.jpg"
+   },
+   "partYards": {
+    "top": 2.2,
+    "trousers": 1.5,
+    "accent": 0.3
+   }
+  },
+  {
+   "id": "native-shirt",
+   "name": "Ankara Panel Native Shirt",
+   "blurb": "Mandarin collar, button front, one side in Ankara. Worn with matching trousers.",
+   "yards": 4.5,
+   "sewingFee": 30000,
+   "parts": [
+    {
+     "id": "body",
+     "label": "Shirt body",
+     "allow": [
+      "senator",
+      "wool"
+     ],
+     "default": [
+      "wool",
+      "navy"
+     ]
+    },
+    {
+     "id": "panel",
+     "label": "Ankara panel and sleeves",
+     "allow": [
+      "ankara",
+      "senator",
+      "wool"
+     ],
+     "default": [
+      "ankara",
+      "crimson-crosses"
+     ]
+    },
+    {
+     "id": "trousers",
+     "label": "Trousers",
+     "allow": [
+      "senator",
+      "wool"
+     ],
+     "default": [
+      "wool",
+      "navy"
+     ]
+    }
+   ],
+   "photos": {
+    "front": "reference/native-shirt_front.jpg",
+    "back": "reference/native-shirt_back.jpg"
+   },
+   "partYards": {
+    "body": 2.0,
+    "panel": 1.0,
+    "trousers": 1.5
+   }
+  },
+  {
+   "id": "agbada",
+   "name": "Free-flow Agbada",
+   "blurb": "Wide flowing top with contrast cuffs, matching trousers and fila cap.",
+   "yards": 8,
+   "sewingFee": 65000,
+   "parts": [
+    {
+     "id": "robe",
+     "label": "Robe",
+     "allow": [
+      "senator",
+      "wool",
+      "ankara"
+     ],
+     "default": [
+      "senator",
+      "maroon"
+     ]
+    },
+    {
+     "id": "cuffs",
+     "label": "Cuffs",
+     "allow": [
+      "senator",
+      "wool",
+      "ankara"
+     ],
+     "default": [
+      "senator",
+      "sky"
+     ]
+    },
+    {
+     "id": "trousers",
+     "label": "Trousers",
+     "allow": [
+      "senator",
+      "wool"
+     ],
+     "default": [
+      "senator",
+      "sky"
+     ]
+    },
+    {
+     "id": "cap",
+     "label": "Fila cap",
+     "allow": [
+      "senator",
+      "wool",
+      "ankara"
+     ],
+     "default": [
+      "senator",
+      "maroon"
+     ]
+    }
+   ],
+   "photos": {
+    "front": "reference/agbada_front.jpg",
+    "side": "reference/agbada_side.jpg"
+   },
+   "partYards": {
+    "robe": 5.0,
+    "cuffs": 0.8,
+    "trousers": 1.8,
+    "cap": 0.4
+   }
+  },
+  {
+   "id": "kaftan",
+   "name": "Embroidered Kaftan",
+   "blurb": "Long kaftan with slim front placket, chest pocket and embroidered cuffs.",
+   "yards": 3.5,
+   "sewingFee": 28000,
+   "also": "Jalabiya or Thobe style",
+   "parts": [
+    {
+     "id": "body",
+     "label": "Kaftan",
+     "allow": [
+      "senator",
+      "wool"
+     ],
+     "default": [
+      "senator",
+      "chocolate"
+     ]
+    },
+    {
+     "id": "thread",
+     "label": "Embroidery thread",
+     "allow": [
+      "thread"
+     ],
+     "default": [
+      "thread",
+      "gold"
+     ]
+    }
+   ],
+   "photos": {
+    "front": "reference/kaftan_front.jpg",
+    "back": "reference/kaftan_back.jpg"
+   },
+   "partYards": {
+    "body": 3.5,
+    "thread": 0
+   }
+  },
+  {
+   "id": "relaxed-set",
+   "name": "Relaxed Shirt and Wide-Leg",
+   "blurb": "Open-collar shirt with rolled sleeves, worn over wide-leg trousers.",
+   "yards": 4.5,
+   "sewingFee": 28000,
+   "parts": [
+    {
+     "id": "shirt",
+     "label": "Shirt",
+     "allow": [
+      "senator",
+      "wool",
+      "ankara"
+     ],
+     "default": [
+      "senator",
+      "olive"
+     ]
+    },
+    {
+     "id": "trousers",
+     "label": "Trousers",
+     "allow": [
+      "senator",
+      "wool"
+     ],
+     "default": [
+      "wool",
+      "black"
+     ]
+    }
+   ],
+   "partYards": {
+    "shirt": 2.2,
+    "trousers": 2.5
+   },
+   "photoSet": {
+    "front": "looks/relaxed3d/front",
+    "side": "looks/relaxed3d/side",
+    "back": "looks/relaxed3d/back"
+   },
+   "photos": {
+    "front": "looks/relaxed3d/front_c.png",
+    "back": "looks/relaxed3d/back_c.png"
+   }
+  }
+ ],
+ "threads": [
+  {
+   "id": "gold",
+   "name": "Gold",
+   "hex": "#c9a24a"
+  },
+  {
+   "id": "silver",
+   "name": "Silver",
+   "hex": "#c9c9cf"
+  },
+  {
+   "id": "cream",
+   "name": "Cream",
+   "hex": "#efe3c4"
+  },
+  {
+   "id": "black",
+   "name": "Black",
+   "hex": "#17171a"
+  },
+  {
+   "id": "wine",
+   "name": "Wine",
+   "hex": "#7a1530"
+  }
+ ]
+}
