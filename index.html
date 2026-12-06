@@ -1,10 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Khay Stitches</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap">
 <style>
 :root{--paper:#F8F4EA;--bone:#EFE8D8;--line:#DDD3BC;--ink:#13152B;--indigo:#1E2A78;--gold:#B08A3C;--gold-d:#8A6A22;--red:#C23B2E;--mute:#6B675C;
---serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color-scheme:light}
+--edge:max(clamp(20px,5vw,72px),calc((100vw - 1200px)/2));--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color-scheme:light}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{background:var(--paper)}
@@ -14,7 +17,7 @@ img{display:block;max-width:100%}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
 a{color:inherit;text-decoration:none}
 em{font-style:italic;color:var(--gold-d)}
-.wrap{padding-inline:max(20px,env(safe-area-inset-left,0px)) max(20px,env(safe-area-inset-right,0px));max-width:1440px;margin-inline:auto}
+.wrap{padding-inline:max(var(--edge),env(safe-area-inset-left,0px)) max(var(--edge),env(safe-area-inset-right,0px))}
 .eyebrow{font:600 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-d);display:flex;align-items:center;gap:10px;margin:0}
 .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--red);display:inline-block}
 h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.015em;text-wrap:balance}
@@ -52,7 +55,7 @@ p{margin:0}
 
 /* hero */
 .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:4vw;align-items:center;min-height:100svh;padding-top:104px;padding-bottom:56px}
-.hero h1{font-size:clamp(3.5rem,9.4vw,9.2rem);line-height:.9;font-weight:400;letter-spacing:-.03em;margin:26px 0 28px}
+.hero h1{font-size:clamp(3.5rem,9.4vw,7.2rem);line-height:.9;font-weight:400;letter-spacing:-.03em;margin:26px 0 28px}
 .hero h1 .ln{display:block;overflow:hidden;padding:.06em 0 .12em;margin-bottom:-.12em}.hero h1 .ln>span{display:block}
 .lede{max-width:34rem;font-size:clamp(1rem,1.3vw,1.18rem);color:#3b3a45;line-height:1.65}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
@@ -88,7 +91,7 @@ p{margin:0}
 .coll-pin{min-height:100vh;display:flex;flex-direction:column;justify-content:center;gap:40px;padding-block:90px 70px;overflow:hidden}
 .coll-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;width:100%}
 .coll-head h2{margin-top:16px}.coll-head p{max-width:22rem;color:var(--mute);font-size:14px}
-.track{display:flex;gap:clamp(18px,2.4vw,36px);padding-inline:max(20px,env(safe-area-inset-left,0px));width:max-content;will-change:transform}
+.track{display:flex;gap:clamp(18px,2.4vw,36px);padding-inline:max(var(--edge),env(safe-area-inset-left,0px));width:max-content;will-change:transform}
 .sc{width:min(78vw,380px);flex:none}
 .sc .ph{aspect-ratio:3/4;overflow:hidden;border-radius:20px;background:var(--bone);position:relative}
 .sc .ph img{position:absolute;left:-10%;top:0;width:120%;max-width:none;height:100%;object-fit:cover;object-position:50% 14%;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
@@ -101,7 +104,7 @@ p{margin:0}
 .sc .go{margin-top:14px;display:inline-flex;gap:8px;font-size:13px;font-weight:600;border-bottom:1px solid var(--ink);padding-bottom:3px}
 .sc.end .ph{background:transparent;border:1px dashed var(--gold);display:flex;flex-direction:column;justify-content:center;gap:18px;padding:30px}
 .sc.end h3{font-size:2.3rem}.sc.end .ph p{color:var(--mute);font-size:14px}
-.prog{height:2px;background:var(--line);margin-inline:max(20px,env(safe-area-inset-left,0px));border-radius:2px;overflow:hidden}.prog i{display:block;height:100%;background:var(--ink);transform:scaleX(0);transform-origin:0 50%}
+.prog{height:2px;background:var(--line);margin-inline:max(var(--edge),env(safe-area-inset-left,0px));border-radius:2px;overflow:hidden}.prog i{display:block;height:100%;background:var(--ink);transform:scaleX(0);transform-origin:0 50%}
 @media (max-width:899px){.coll-pin{min-height:0;padding-block:70px}.track{width:auto;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:none}.track::-webkit-scrollbar{display:none}.sc{scroll-snap-align:center}.sc .ph img{left:0;width:100%}.prog{display:none}}
 
 /* fabrics */
@@ -144,6 +147,8 @@ p{margin:0}
 .studio .ph img{max-width:none;width:100%;height:112%;object-fit:cover;object-position:50% 100%}
 .studio .ring{position:absolute;right:-8px;bottom:-8px;width:140px;height:140px}
 .studio h2{margin:16px 0 20px}.studio p.t{color:#3b3a45;max-width:30rem}
+.soon{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;border:1px dashed var(--gold);color:var(--gold-d);font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.soon:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red)}
 .studio .note{margin-top:14px;font-size:12px;color:var(--mute)}
 .studio .stepsx{display:flex;gap:26px;margin:28px 0 34px;flex-wrap:wrap}.studio .stepsx div{font-size:13px;color:var(--mute)}.studio .stepsx b{display:block;font:500 2rem/1 var(--serif);color:var(--ink)}
 @media (max-width:900px){.studio .grid{grid-template-columns:1fr}.studio .ph{max-width:340px}}
@@ -165,7 +170,7 @@ p{margin:0}
 
 /* cta + footer */
 .cta{padding-block:clamp(90px,14vw,190px);text-align:center;border-top:1px solid var(--line)}
-.cta h2{font-size:clamp(3.4rem,13vw,13rem);line-height:.88;letter-spacing:-.035em}
+.cta h2{font-size:clamp(2.6rem,7vw,6rem);line-height:.95;letter-spacing:-.03em}
 .cta h2 .l{display:inline-block;will-change:transform;cursor:default}.cta h2 em{color:var(--gold-d)}
 .cta .ph{margin:38px 0 8px;font:500 clamp(1.5rem,3vw,2.4rem)/1 var(--serif);letter-spacing:.02em}
 .cta .cta-row{justify-content:center}
@@ -211,12 +216,9 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 @media (max-width:560px){#sheet .card{padding:26px 16px 20px}.two{grid-template-columns:1fr}}
 #loaderr{padding:120px 20px;text-align:center;color:var(--mute)}
 @media (prefers-reduced-motion:reduce){.folds{animation:none}}
-
-
-.soon{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;border:1px dashed var(--gold);color:var(--gold-d);font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase}
-.soon:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red)}
 </style>
-
+</head>
+<body>
 <div id="bar"></div><div id="cur"><span></span></div>
 <div id="pre" aria-hidden="true"><div class="nm"><span>Khay Stitches</span></div>
  <svg viewBox="0 0 360 16"><line x1="2" y1="8" x2="358" y2="8" stroke="#B08A3C" stroke-width="2" stroke-dasharray="9 9" stroke-linecap="round" id="preLine"/></svg>
@@ -231,7 +233,7 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <main id="top">
 <section class="hero wrap">
  <div class="hero-l">
-  <p class="eyebrow">Bespoke tailoring · Nigeria</p>
+  <p class="eyebrow"><span class="dot"></span>Bespoke tailoring · Nigeria</p>
   <h1><span class="ln"><span>Cut for <em>you.</em></span></span><span class="ln"><span>Stitched</span></span><span class="ln"><span>to last.</span></span></h1>
   <p class="lede">Native wear sewn to your measurements in Senator, Cashmere wool and Ankara. Choose the style and the cloth here, or bring your own fabric.</p>
   <div class="cta-row"><button class="btn mag" data-order data-cur="Order">Start my order <i>→</i></button><a class="btn ghost mag" href="#fabrics" data-go>Browse the fabrics</a></div>
@@ -281,7 +283,7 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
   <h2 data-mask>See it before<br><em>we cut it.</em></h2>
   <p class="t">Soon you will dress our 3D mannequin in any Senator cloth, spin it all the way round and watch the price update. Until then, pick your cloth in the library above and send your order.</p>
   <div class="stepsx"><div><b>360°</b>Turn it round</div><div><b>22</b>Colours to try</div><div><b>Live</b>Price estimate</div></div>
- <span class="soon">Coming soon</span>
+  <span class="soon">Coming soon</span>
   <p class="note">We are putting the finishing touches on it.</p>
  </div>
 </div></section>
@@ -337,6 +339,7 @@ footer .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const STUDIO_URL='https://claude.ai/artifact/SFN1cTmasr6nJyFPRy7YRy';
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const HAS=typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined';
 const LOOK={senator:'img/senator.jpg',"native-shirt":'img/shirt.jpg',agbada:'img/agbada.jpg',kaftan:'img/kaftan.jpg'};
@@ -549,7 +552,7 @@ function animate(){
  /* collection: pinned horizontal on desktop */
  const mm=gsap.matchMedia();
  mm.add('(min-width: 900px)',()=>{
-  const tr=$('#track'),dist=()=>Math.max(0,tr.scrollWidth-innerWidth+40);
+  const tr=$('#track'),dist=()=>Math.max(0,tr.scrollWidth-innerWidth+parseFloat(getComputedStyle(tr).paddingLeft));
   const tw=gsap.to(tr,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'.coll-pin',pin:true,scrub:.7,start:'top top',end:()=>'+='+dist(),invalidateOnRefresh:true,anticipatePin:1,onUpdate:s=>gsap.set('#prog',{scaleX:s.progress})}});
   $$('.sc:not(.end) img').forEach(im=>gsap.fromTo(im,{xPercent:-7},{xPercent:7,ease:'none',scrollTrigger:{trigger:im.closest('.sc'),containerAnimation:tw,start:'left right',end:'right left',scrub:true}}));
   $$('.sc').forEach((c,i)=>gsap.from(c,{y:80,opacity:0,duration:1,ease:'power3.out',delay:i*.08,scrollTrigger:{trigger:'.coll-pin',start:'top 70%',once:true}}));
@@ -596,3 +599,5 @@ function animate(){
  addEventListener('load',()=>ScrollTrigger.refresh());
 }
 </script>
+</body>
+</html>
